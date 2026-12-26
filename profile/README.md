@@ -6,7 +6,7 @@
 <p align="center"><strong>在仿真中自主学习，在物理世界持续进化。</strong></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WorldMindAI/.github/main/profile/cover.jpg" width="100%" alt="An industrial robot arm, a humanoid robot reaching for a soccer ball, and a dexterous hand holding a cube">
+  <img src="https://raw.githubusercontent.com/WorldMindAI/.github/main/profile/cover.jpg?v=3938cb2" width="100%" alt="An industrial robot arm, a humanoid robot reaching for a soccer ball, and a dexterous hand holding a cube">
 </p>
 
 A robot picks up an object, but it slips from the gripper halfway through the move. Should the robot change where it grips the object or how it moves its arm?
